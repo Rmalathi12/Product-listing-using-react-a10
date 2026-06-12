@@ -1,7 +1,7 @@
 // App.jsx - Main Application Component
 import React, { useState } from 'react';
 import { productData } from './data/products';
-import Navbar from './components/Navbar';
+import Navbar from './components/NavBar';
 import SearchBar from './components/SearchBar';
 import FilterSort from './components/FilterSort';
 import ProductList from './components/ProductList';
